@@ -49,3 +49,4 @@ Finalizing our application by testing our application “Food Lab”. This inclu
 <img src='https://github.com/ciscohern/Food-Lab/blob/master/images/Screen%20Shot%202018-03-02%20at%208.07.13%20PM.png?raw=true' />
 
 <img src='https://github.com/ciscohern/Food-Lab/blob/master/images/Screen%20Shot%202018-03-02%20at%208.07.21%20PM.png?raw=true'/>
+<img src='https://github.com/ciscohern/Food-Lab/blob/master/images/Screen%20Shot%202018-03-02%20at%208.07.27%20PM.png?raw=true'/>
