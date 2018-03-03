@@ -46,3 +46,4 @@ Develop a fundamental design outline for the front-end of our application “Foo
 Finalizing our application by testing our application “Food Lab”. This includes fixing user interface issues, make sure the API’s are running smoothly, and everything is functioning as designed.  We will focusing on making sure the application “Food Lab” is ready for production/market use. 
 
 ## Mocks
+<img src='https://github.com/ciscohern/Food-Lab/blob/master/images/Screen%20Shot%202018-03-02%20at%208.07.13%20PM.png?raw=true' />
