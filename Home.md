@@ -33,7 +33,8 @@ Being a college student makes it hard to come up with different recipes because 
     - Facebook login will be used for the user login feature within the “Food Lab” application. Users will be able to create a login by incorporating the users information from Facebook.
 * [Spoonacular Recipe API](https://spoonacular.com/food-api/docs/find-recipes-by-ingredients)  
     - Spoonacular lets you find recipes that either maximize the usage of ingredients you have at hand (pre shopping) or minimize the ingredients that you don't currently have (post shopping).
-
+<img src='https://github.com/ciscohern/Food-Lab/blob/master/images/FoodLab.jpg?raw=true' />  
+  
 ## What could go wrong?
 Mobile development is fairly new to us, as we are at varying levels of knowledge with the technologies. The API we will be using has not been tested by us and could prove to be difficult. Also, working with the Android Studios IDE can be very time consuming for compiling, so staying on-top of our milestones could be a challenge due to wasted time waiting for the application to compile. 
 
