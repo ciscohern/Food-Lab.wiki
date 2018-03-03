@@ -45,4 +45,5 @@ Develop a fundamental design outline for the front-end of our application “Foo
 ### Milestone 3:   
 Finalizing our application by testing our application “Food Lab”. This includes fixing user interface issues, make sure the API’s are running smoothly, and everything is functioning as designed.  We will focusing on making sure the application “Food Lab” is ready for production/market use. 
 
-
+## Mocks
+![](https://imgur.com/a/ujUQz)
