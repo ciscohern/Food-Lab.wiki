@@ -1,19 +1,19 @@
 # CST-438 Food Lab
 Food Lab is an application that allows the user to find and make recipes based off of the ingredients they have available to them at home. 
 ## Meet the team
-* Joe Antongiovanni: (title)  
+* Joe Antongiovanni: (System Engineer)  
    * Email: jantongiovanni@csumb.edu  
    * Github: https://github.com/jantongiovanni  
    * Slack: @Joe A  
-* Logan Louks: (title)  
+* Logan Louks: (Quality Assurance)  
    * Email: llouks@csumb.edu  
    * Gihub: https://github.com/llouks  
    * Slack: @Llouks  
-* Francisco Hernandez: (title)  
+* Francisco Hernandez: (Project Manager)  
    * Email: frhernandez@csumb.edu  
    * Gihub: https://github.com/ciscohern  
    * Slack: @Cisco  
-* Lesley Amezcua: (title)  
+* Lesley Amezcua: (Software Architect)  
    * Email: lamezcua@csumb.edu  
    * Gihub: https://github.com/Lesley-Amezcua  
    * Slack: @Lesley Amezcua  
