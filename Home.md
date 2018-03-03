@@ -42,7 +42,7 @@ Mobile development is fairly new to us, as we are at varying levels of knowledge
 ### Milestone 1: 
 Develop a fundamental design outline for the front-end of our application “Food Lab”. This includes having a presentable theme for the entirety of the application as well as developing the necessary screens (login/sign-up , recipes per food category, select your ingredients to view recipes of those ingredients, search, upload your own recipes, ect).  This captures the foundation of developing our user stories.
 ### Milestone 2: 
-
+Have a simple running application that can store users in the database while recognizing members that have accounts already , extract information from the Facebook api in order to log in, and have the spoonacular api functioning and retrieving recipes based off of the ingredients input by the user. Finish most of the user stories.
 ### Milestone 3:   
 Finalizing our application by testing our application “Food Lab”. This includes fixing user interface issues, make sure the API’s are running smoothly, and everything is functioning as designed.  We will focusing on making sure the application “Food Lab” is ready for production/market use. 
 
